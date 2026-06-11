@@ -1,0 +1,1 @@
+logistic regression model file in pkl format and api testing
